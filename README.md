@@ -52,7 +52,10 @@ In this study, the dataset used to train the DL-based channel estimation models 
 
 ![Defensive Distillation](https://github.com/ocatak/6g-channel-estimation-dataset/raw/main/model_plot.png)
 
+## License
 
+This dataset is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt it for any purpose, including commercially, provided you give appropriate credit by citing:
 
+> F. Ö. Çatak, M. Kuzlu, E. Çatak, Ü. Cali and Ö. Güler, "Defensive distillation-based adversarial attack mitigation method for channel estimation using deep learning models in next-generation wireless networks," *IEEE Access, 2022*. doi:[10.1109/ACCESS.2022.3206385](https://doi.org/10.1109/ACCESS.2022.3206385)
 
-
+See [LICENSE](LICENSE) for the full license text.
